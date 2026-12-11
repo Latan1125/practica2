@@ -1,0 +1,67 @@
+:root {
+  --octagon-color-bg-page: #17143a;
+  --octagon-color-bg-surface: #23204d;
+  --octagon-color-bg-subtle: #2f2a6a;
+  --octagon-color-bg-accent-soft: #302b69;
+  --octagon-color-border-default: #413e74;
+  --octagon-color-text-primary: #e8e7ec;
+  --octagon-color-text-secondary: #b9b3d4;
+  --octagon-color-text-accent: #79cee8;
+  --octagon-color-text-danger: #ff91ae;
+
+  --octagon-status-assigned-bg: #203f57;
+  --octagon-status-assigned-fg: #79cee8;
+  --octagon-status-resolved-bg: #214544;
+  --octagon-status-resolved-fg: #80e1b3;
+  --octagon-status-in-progress-bg: #443955;
+  --octagon-status-in-progress-fg: #ffd482;
+  --octagon-status-new-bg: #2f2a6a;
+  --octagon-status-new-fg: #c9c3ff;
+  --octagon-status-closed-bg: #34314f;
+  --octagon-status-closed-fg: #b9b3d4;
+
+  --octagon-priority-critical: #ff91ae;
+  --octagon-priority-high: #ffd482;
+  --octagon-priority-medium: #79cee8;
+  --octagon-priority-low: #b9b3d4;
+
+  --octagon-spacing-xs: 4px;
+  --octagon-spacing-lg: 16px;
+  --octagon-radius-md: 4px;
+  --octagon-radius-full: 999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Montserrat', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--octagon-color-text-primary);
+  background:
+    radial-gradient(1200px 600px at 20% 0%, #1f1b4d 0%, transparent 60%),
+    var(--octagon-color-bg-page);
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
